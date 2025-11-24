@@ -35,6 +35,7 @@ src/
  ├── layouts/      # 공통 레이아웃
  ├── routes/       # 라우팅 설정
  └── components/   # 공용 컴포넌트
+```
 
 ## 🛠 개발 가이드
 
